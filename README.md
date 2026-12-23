@@ -1,8 +1,8 @@
 # Hi, I'm Tushar 👋
 
-🎓 B.Tech CSE (Artificial Intelligence & Data Science) — 3rd Year, 5th Semester
-🏫 Gurugram University, Haryana
-📍 Gurugram, Delhi NCR, India
+🎓 B.Tech CSE (Artificial Intelligence & Data Science) — 3rd Year
+🏫 KIIT College of Engineering, Maruti Kunj, Gurugram
+📍 Gurugram, Haryana, India
 
 ## About Me
 - 🔭 Currently learning Data Structures, Software Engineering and AI/ML fundamentals
